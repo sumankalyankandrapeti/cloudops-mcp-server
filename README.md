@@ -36,3 +36,5 @@ mcp dev server.py
 ## Notes
 - All logging writes to `sys.stderr` so `stdout` remains clean JSON-RPC.
 - Uses mock CloudOps data; `tickets.json` and `.venv/` are gitignored.
+
+![Demo](docs/demo.png)
